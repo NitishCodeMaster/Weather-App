@@ -3,7 +3,7 @@
 A simple and responsive Weather App built using **React.js** that shows real-time weather information using the **OpenWeatherMap API**.
 
 ##  Live Demo
-🔗 [Live Website](https://your-live-link.netlify.app)
+🔗 https://weather-app-sigma-plum-71.vercel.app/
 
 ---
 
