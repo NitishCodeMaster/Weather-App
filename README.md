@@ -29,7 +29,7 @@ A simple and responsive Weather App built using **React.js** that shows real-tim
 
 ## 📷 Screenshots
 
-![Weather App Screenshot](https://via.placeholder.com/800x400.png?text=Weather+App)
+![Weather App Screenshot] (./src/screenshot/weather.png)
 
 ---
 
