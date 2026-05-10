@@ -1,13 +1,33 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-  font-family: "Poppins", sans-serif;
 }
+
+html {
+  background: #dbeafe;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background:
+    linear-gradient(135deg, rgba(20, 184, 166, 0.22), transparent 34%),
+    linear-gradient(225deg, rgba(249, 115, 22, 0.2), transparent 30%),
+    #e2e8f0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
 .app {
   min-height: 100vh;
   display: grid;
-  background: #e2d4ff;
+  place-items: center;
+  padding: 34px 0;
 }
